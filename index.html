@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI-image-generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>AI Image Generator</h1>
+            <p>Creating images from text prompts using AI.</p>
+        </div>
+        <div class="generator-section">
+            <div class="input-group">
+                <label for="prompt">Enter your image description</label>
+                <textarea class="prompt-input" id="prompt" placeholder="Describe the image you want to generate... (e.g., 'A cat is drink a milk')"></textarea>
+            </div>
+        </div>
+        <div class="controls">
+            <div class="control-group">
+                <label for="style">Art Style</label>
+                <select class="control-input" id="style">
+                    <option value="realistic">Realistic</option>
+                    <option value="cartoon">Cartoon</option>
+                    <option value="abstract">Abstract</option>
+                    <option value="fantasy">Fantasy</option>
+                    <option value="vintage">Vintage</option>
+                    <option value="cyberpunk">Cyberpunk</option>
+                </select>
+            </div>
+            <div class="control-group">
+                <label for="resolution">Resolution</label>
+                <select class="control-input" id="resolution">
+                    <option value="512*512">512 * 512</option>
+                    <option value="768*768">768 * 768</option>
+                    <option value="1024*1024">1024 * 1024</option>
+                    <option value="1536*1024">1536 * 1024</option>
+                </select> 
+            </div>
+            <div class="control-group">
+                <label for="quality">Quality</label>
+                <select class="control-input" id="quality">
+                    <option value="standard">Standard</option>
+                    <option value="High">High</option>
+                    <option value="Ultra">Ultra</option>
+                </select>
+            </div>
+            <div class="control-group">
+                <label for="count">Number of Images</label>
+                <select class="control-input" id="count">
+                    <option value="1">1 Image</option>
+                    <option value="2">2 Images</option>
+                    <option value="3">3 Images</option>
+                </select>
+            </div>
+        </div>
+
+        <button class="generate-btn" id="generateBtn">
+            <span class="laoding-spinner"></span>
+            <span class="btn-text">Generator Image</span>
+        </button>
+    </div>
+    
+
+
+    <script src="script.js"></script>
+</body>
+</html>
